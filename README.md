@@ -61,8 +61,8 @@ I structured the project to be clean and maintainable:
 
 First, clone the repository and install the required dependencies:
 ```bash
-git clone [YOUR_REPOSITORY_LINK]
-cd [YOUR_REPOSITORY_NAME]
+git clone https://github.com/alborzbm/6G-Traffic-Analysis-Project.git
+cd 6G-Traffic-Analysis-Project
 pip install -r requirements.txt
 ```
 Make sure `Dataset.csv` is in the `data/` folder.
